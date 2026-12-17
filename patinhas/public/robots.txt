@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /minha-area
+Disallow: /entrar
+Disallow: /cadastro
+Disallow: /recuperar-senha
+Disallow: /redefinir-senha
